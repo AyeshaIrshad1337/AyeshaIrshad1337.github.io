@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Ayesha Irshad — AI Engineer</title>
-<meta name="description" content="Ayesha Irshad, AI engineer. From labelling training data to building agents and knowledge graphs that reason — the story so far, in five chapters."/>
+<meta name="description" content="Ayesha Irshad, AI engineer for agentic AI and LLM systems. 3+ years building AI, the last two shipping production agents. Former Research Team Lead at Codet.ai, founder of Spire, IEEE-published."/>
 <link rel="icon" type="image/png" href="image.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -41,10 +41,10 @@ em{font-style:italic;color:var(--acc)}
 /* light text on dark needs more weight, more size and a quieter backdrop */
 :root[data-theme=night] #graph{opacity:.42}
 :root[data-theme=flare] #graph{opacity:.35}
-#now .beat h3,#now .side h2,#now .work summary h3{font-weight:480;letter-spacing:-.015em}
-#now .beat p,#now .work details p{font-size:17.5px;line-height:1.7;font-weight:450}
-#now .kit p{font-size:16.5px;font-weight:450}
-#now .mono,#now .step,#now .work summary span{font-size:12.5px;font-weight:500}
+.ch[data-theme=night] .beat h3,.ch[data-theme=night] .side h2,.ch[data-theme=night] .work summary h3{font-weight:480;letter-spacing:-.015em}
+.ch[data-theme=night] .beat p,.ch[data-theme=night] .work details p{font-size:17.5px;line-height:1.7;font-weight:450}
+.ch[data-theme=night] .kit p,.ch[data-theme=night] .stats span{font-size:16px;font-weight:450}
+.ch[data-theme=night] .mono,.ch[data-theme=night] .step,.ch[data-theme=night] .work summary span{font-size:12.5px;font-weight:500}
 #progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:60;background:var(--acc);transform-origin:0 50%;transform:scaleX(0)}
 
 /* nav */
@@ -80,7 +80,8 @@ em{font-style:italic;color:var(--acc)}
 .js .hero h1 span{opacity:0;transform:translateY(40px);animation:rise 1.1s var(--ease) forwards}
 .js .hero h1 span:nth-child(2){animation-delay:.9s}
 @keyframes rise{to{opacity:1;transform:none}}
-.lede{max-width:540px;font-size:18px;color:var(--dim);margin:0 0 30px}
+.lede{max-width:640px;font-size:18px;color:var(--dim);margin:0 0 30px}
+.lede+.lede{font-size:15.5px;color:var(--mute);margin-top:-16px}
 .glance{list-style:none;margin:0 0 34px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:24px;max-width:1000px;font-size:15.5px;font-weight:500;line-height:1.4}
 .glance .mono{display:block;margin-bottom:5px;font-weight:400}
 @media(max-width:760px){.glance{grid-template-columns:1fr 1fr;gap:18px}}
@@ -117,6 +118,10 @@ em{font-style:italic;color:var(--acc)}
 .fact b{color:var(--ink);font-weight:500}
 .big{font-family:var(--serif);font-weight:300;font-size:clamp(64px,10vw,140px);line-height:.9;letter-spacing:-.06em;margin:0 0 20px;white-space:nowrap}
 .big small{font-size:.42em;color:var(--acc);letter-spacing:-.02em}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:28px 0 24px;padding-top:18px;border-top:1px solid var(--line)}
+.stats b{display:block;font-family:var(--serif);font-weight:350;font-size:clamp(30px,3.4vw,44px);line-height:1;letter-spacing:-.03em;color:var(--acc)}
+.stats span{display:block;margin-top:8px;font-size:14px;line-height:1.4;color:var(--dim)}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}}
 .lnk{position:relative;font-weight:500;color:var(--acc)}
 .lnk::after{content:'';position:absolute;left:0;bottom:-3px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s var(--ease)}
 .lnk:hover::after{transform:scaleX(1);transform-origin:0 50%}
@@ -190,25 +195,27 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
   <a href="#models"><span>2024 · Models</span></a>
   <a href="#paper"><span>2024 · A paper</span></a>
   <a href="#agents"><span>2025 · Agents</span></a>
-  <a href="#now"><span>Now · Reasoning</span></a>
+  <a href="#now"><span>2025–26 · Codet.ai</span></a>
+  <a href="#building"><span>Now · Spire</span></a>
   <a href="#next"><span>Next</span></a>
 </nav>
 
 <div class="hud" aria-hidden="true"><i></i><span id="hud">one data point</span></div>
 
 <header id="top" class="wrap hero" data-ch data-theme="paper">
-  <div class="mono">AI engineer · Karachi, Pakistan</div>
-  <h1><span>I started by <em>labelling</em> data.</span><span>Now I build machines that <em>reason</em> about it.</span></h1>
-  <p class="lede">I'm <b>Ayesha</b>. Two-plus years of shipping models, agents and knowledge graphs. This is the story so far, in five chapters — the graph behind this page grows as you read.</p>
+  <div class="mono">AI engineer · Agentic AI &amp; LLM systems · Karachi, Pakistan</div>
+  <h1><span>I build AI agents that <em>reason</em></span><span>and show their <em>work</em>.</span></h1>
+  <p class="lede">I'm <b>Ayesha</b>, an AI engineer with <b>3+ years</b> building AI systems, the last two full-time shipping <b>production agentic AI</b>: multi-agent workflows on LangGraph, RAG, voice and DM agents, knowledge-graph reasoning and LLM evaluation. Most recently I led the research team at <b>Codet.ai</b>, where every agent action was checked against policy before it ran and left an audit trail.</p>
+  <p class="lede">It started with labelling one data point. The story so far is in six chapters, and the graph behind this page grows as you read.</p>
   <ul class="glance">
-    <li><span class="mono">Now</span>Research Team Lead, building agents and knowledge graphs</li>
+    <li><span class="mono">Latest</span>Research Team Lead, Codet.ai · promoted from AI Software Engineer</li>
+    <li><span class="mono">Now</span>Founder, Spire</li>
     <li><span class="mono">Published</span>IEEE INMIC 2024</li>
     <li><span class="mono">Award</span>2nd place, TeknoFest 2024</li>
-    <li><span class="mono">Stack</span>Python · LangGraph · PostgreSQL</li>
   </ul>
   <div class="acts">
     <a class="go" href="#labels"><i></i>Scroll to begin</a>
-    <a class="lnk" href="#now">Skip to current work →</a>
+    <a class="lnk" href="#now">Skip to the agent work →</a>
     <a class="lnk" href="https://drive.google.com/file/d/1BBfrr9IwLIgq-DGEpn9WsEtf6PwRnRUQ/view?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a>
   </div>
   <div class="note">one data point. keep scrolling.</div>
@@ -236,6 +243,7 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
         <p>For almost two years I worked across very different problems: modelling RIS-assisted UAV links in MATLAB and with LSTMs, training CNNs to classify brain-therapy data, and clearing haze out of images with DehazeNet and AOD-Net.</p>
         <p>Then recommenders. I rebuilt GAN-based models on MovieLens — APR, AMR, CollaGAN, ACAE — along with PlasticGAN and autoencoders. The habit that stuck: read the paper, then make it run.</p>
         <div class="fact"><b class="org">FAST NUCES Karachi</b><span class="mono"><b>Jun 2023 — Mar 2025</b> · AI Researcher, internship</span></div>
+        <p style="margin-top:14px"><a class="lnk" href="https://github.com/AyeshaIrshad1337/Recommendation-System-Based-On-GAN" target="_blank" rel="noopener">GAN recommender →</a>&ensp;&ensp;<a class="lnk" href="https://github.com/AyeshaIrshad1337/image-dehazing" target="_blank" rel="noopener">Image dehazing →</a></p>
       </div>
       <div class="beat rv">
         <h3>Somewhere in there, I ran the tech for a festival.</h3>
@@ -295,6 +303,7 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
         <h3>And I graduated.</h3>
         <p>Four years of Artificial Intelligence at FAST NUCES Karachi: computer vision, NLP, neural networks, machine learning, database systems.</p>
         <div class="fact"><b class="org">FAST NUCES Karachi</b><span class="mono"><b>2021 — 2025</b> · BS Artificial Intelligence · Member, ACM and IEEE</span></div>
+        <p style="margin-top:18px">More from those years on GitHub: <a class="lnk" href="https://github.com/AyeshaIrshad1337/Woven" target="_blank" rel="noopener">Woven</a>, a k-NN book recommender; <a class="lnk" href="https://github.com/AyeshaIrshad1337/SmartPick" target="_blank" rel="noopener">SmartPick</a>, a genetic-algorithm recommender; and <a class="lnk" href="https://github.com/AyeshaIrshad1337/PhishGuard" target="_blank" rel="noopener">PhishGuard</a>, phishing-URL detection.</p>
       </div>
     </div>
   </section>
@@ -328,7 +337,7 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
 
   <section id="now" class="ch" data-ch data-theme="night">
     <div class="side">
-      <div class="num">05</div><h2>Now: systems that reason.</h2><div class="mono">Sep 2025 — Present</div>
+      <div class="num">05</div><h2>Then, agents in production.</h2><div class="mono">Sep 2025 — Nov 2026 · Codet.ai</div>
       <div class="path" aria-hidden="true">
         <div class="step" style="--n:5">bandits choose</div>
         <div class="step" style="--n:4">beliefs propagate</div>
@@ -340,43 +349,68 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
     </div>
     <div class="beats">
       <div class="beat rv">
-        <h3>What I've been working on.</h3>
-        <p>Agents for a multi-tenant B2B automation platform, the graph they reason over, and the data layer underneath. I lead the research team and still build hands-on.</p>
-        <p>One idea runs through all of it: an agent should be able to say why it did something, and be stopped before it does the wrong thing. So the reasoning lives where it can be checked, and every action passes a gate first.</p>
-        <p>I also write the specs, including a 12,700-word design for an experimentation engine and a goal-linked spec language and benchmark for UI/UX generation.</p>
-        <div class="fact"><b class="org">Research Team Lead</b><span class="mono"><b>Sep 2025 — Present</b> · promoted from AI Software Engineer L2</span></div>
+        <h3>Agents that act, and can be stopped before they act wrongly.</h3>
+        <p>Codet.ai is a multi-tenant B2B go-to-market automation platform. I joined as an AI Software Engineer and was <b>promoted to Research Team Lead</b>: I set research direction for the AI platform and kept building hands-on.</p>
+        <p>One idea ran through all of it: an agent should be able to say why it did something, and be stopped before it does the wrong thing. So the reasoning lived where it could be checked, and every agent action was checked against policy before it ran and left an audit trail.</p>
+        <p>I also wrote the specs: a 12,700-word design for a GTM experimentation engine (schemas, role-based access control, state machines, KPIs, simulation), a goal-linked spec language and benchmark for UI/UX generation, and Figma flows that took specs to the design team.</p>
+        <div class="stats">
+          <div><b>6</b><span>platforms, one DM agent</span></div>
+          <div><b>7</b><span>layers in the RAG pipeline</span></div>
+          <div><b>140+</b><span>tables in the data layer</span></div>
+          <div><b>159/159</b><span>triage cases matched the original</span></div>
+        </div>
+        <div class="fact"><b class="org">Codet.ai</b><span class="mono"><b>Sep 2025 — Nov 2026</b> · Research Team Lead · promoted from AI Software Engineer L2 · Onsite, Pakistan</span></div>
       </div>
 
       <div class="beat rv">
         <div class="work">
-          <details name="w" open><summary><span>01</span><h3>A knowledge graph that reasons inside the database<small>Reasoning runs as SQL, on YugabyteDB</small></h3></summary>
-            <p>A neurosymbolic hypergraph on YugabyteDB where reasoning runs as SQL functions: an ontology-typed graph, symbolic filters before HNSW vector search, geometric scoring over <b>1024-d embeddings</b>, causal path enumeration, and Bayesian belief propagation with Thompson Sampling bandits.</p></details>
-          <details name="w"><summary><span>02</span><h3>Reasoning you can audit<small>Formal contracts gate every agent action</small></h3></summary>
-            <p>Formal contracts and state-machine model checking gate <b>every agent action</b> and record how it was justified. Conclusions are invalidated when their sources change. Graph branching allows what-if reasoning, and an LLM planner's query plans are validated before they run.</p></details>
+          <details name="w" open><summary><span>01</span><h3>Agents that hold conversations<small>A DM agent on six platforms and a real-time voice agent</small></h3></summary>
+            <p>A Python, FastAPI and LangGraph service that runs direct-message conversations across <b>LinkedIn, Instagram, X, Reddit, Facebook and WhatsApp</b>, with LangGraph kept to the AI steps: generation, enrichment and reply classification. I also designed the integration of a real-time outbound voice agent on Telnyx, Deepgram and Gemini Flash using <b>zero new schema objects</b>; a 7-pass analysis surfaced 19 bugs.</p></details>
+          <details name="w"><summary><span>02</span><h3>An agent platform that refuses by default<small>Policy engine, undo receipts, five-level autonomy</small></h3></summary>
+            <p>I rebuilt the AI agent platform so every read and write passes a policy engine behind a refuse-by-default API. Commands are transactional and can be undone through receipts. The assistant runs on a <b>five-level autonomy ladder</b> defined in the ontology itself.</p></details>
           <details name="w"><summary><span>03</span><h3>Documents into knowledge<small>A 7-layer RAG pipeline for 100+ page documents</small></h3></summary>
-            <p>A 7-layer, ontology-aware RAG pipeline that ingests <b>100+ page documents</b>: two agents deliberating on LangGraph, graph-aware deduplication, rule extraction and strict source grounding, measured on recall and cycle consistency.</p></details>
-          <details name="w"><summary><span>04</span><h3>An agent platform that refuses by default<small>Policy engine, undo receipts, five-level autonomy</small></h3></summary>
-            <p>Every read and write goes through a policy engine. Commands are transactional and can be undone through receipts. The assistant runs on a <b>five-level autonomy ladder</b> defined in the ontology itself.</p></details>
-          <details name="w"><summary><span>05</span><h3>One data layer for every channel<small>24 schemas, 140+ tables, event-sourced CQRS</small></h3></summary>
-            <p><b>24 schemas, 140+ tables, 130+ functions</b> and 8 state machines on an event-sourced CQRS design: conversation threading, contact identity, consent, sequences, lead scoring and audit trails. Plus a wider platform design of 128 tables with row-level security and CDC ingestion.</p></details>
-          <details name="w"><summary><span>06</span><h3>Agents that hold conversations<small>A DM agent on six platforms and a real-time voice agent</small></h3></summary>
-            <p>A FastAPI and LangGraph service running DMs across LinkedIn, Instagram, X, Reddit, Facebook and WhatsApp, and a real-time outbound voice agent on Telnyx, Deepgram and Gemini Flash — integrated with <b>zero new schema objects</b>.</p></details>
+            <p>A 7-layer, ontology-aware RAG pipeline that ingests <b>100+ page documents</b> into the knowledge graph: two agents deliberating on LangGraph, graph-aware deduplication, rule extraction and strict source grounding. After an adversarial review I added recall and cycle-consistency metrics.</p></details>
+          <details name="w"><summary><span>04</span><h3>A knowledge graph that reasons inside the database<small>Reasoning runs as SQL, on YugabyteDB</small></h3></summary>
+            <p>I developed on and extended a neurosymbolic hypergraph on YugabyteDB where reasoning runs as SQL functions: an ontology-typed graph, symbolic filters before HNSW vector search, geometric scoring over <b>1024-d embeddings</b>, causal path enumeration, and Bayesian belief propagation with Thompson Sampling bandits.</p></details>
+          <details name="w"><summary><span>05</span><h3>Reasoning you can audit<small>Formal contracts gate every agent action</small></h3></summary>
+            <p>Formal contracts (OCL) and state-machine model checking gate <b>every agent action</b> and record how it was justified. Conclusions are invalidated when their sources change, graph branching allows what-if reasoning, and query plans written by an LLM are validated before they run.</p></details>
+          <details name="w"><summary><span>06</span><h3>One data layer for every channel<small>24 schemas, 140+ tables, event-sourced CQRS</small></h3></summary>
+            <p>I built and extended the central omni-channel data layer on PostgreSQL and YugabyteDB: <b>24 schemas, 140+ tables, 130+ functions</b> and 8 state machines on an event-sourced CQRS design, covering conversation threading, contact identity, consent, lead scoring and audit trails. I also architected a 128-table platform schema with row-level security and CDC ingestion through Debezium.</p></details>
           <details name="w"><summary><span>07</span><h3>Proof, not vibes<small>Differential testing: 159/159, 450/450, 801/810</small></h3></summary>
-            <p>Rebuilt a rule engine in PL/pgSQL and differentially tested it against the original: <b>159/159</b>, <b>450/450</b> and <b>801/810</b> across stages. Also an LLM-driven SQL certification pipeline with Gemini 2.5 Pro and the Z3 solver.</p></details>
+            <p>I re-created the first-contact flow of the company's AI startup coach as a PL/pgSQL rule engine and tested it against the original as an oracle: <b>159/159</b> on triage, <b>450/450</b> on geography decisions and <b>801/810</b> on settled lines. I also built an LLM-driven SQL function certification pipeline on LangGraph, Gemini 2.5 Pro and the Z3 solver, and fixed seven critical bugs in its validator.</p></details>
           <details name="w"><summary><span>08</span><h3>A crawler that rewrites its own prompts<small>Self-improving prompts through GEPA</small></h3></summary>
             <p>A semantic web crawler that improves itself through GEPA reflective prompt evolution, with a persistent long-term memory and world model.</p></details>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="building" class="ch" data-ch data-theme="night">
+    <div class="side"><div class="num">06</div><h2>Now: building my own.</h2><div class="mono">Now</div></div>
+    <div class="beats">
+      <div class="beat rv">
+        <h3>Spire: the architecture before the contract.</h3>
+        <p>Freelancers and studios are often asked for a fixed price before anyone has designed the software.</p>
+        <p>Spire generates a <b>checked software architecture</b> for each prospective client project, so they can scope and quote before they sign. I'm building it as its founder.</p>
+        <div class="fact"><b class="org">Spire</b><span class="mono"><b>Founder</b> · Architecture intelligence platform</span></div>
+        <p style="margin-top:14px"><a class="lnk" href="https://getspire.co/" target="_blank" rel="noopener">getspire.co →</a></p>
+      </div>
+      <div class="beat rv">
+        <h3>Kairos: a crypto engine with bounded risk.</h3>
+        <p>A second trading engine after NEXUS, this one designed around bounded risk. It's in progress.</p>
+        <span class="mono fact"><b>In progress</b> · Side project</span>
       </div>
 
       <div class="beat rv">
         <h3>What I reach for.</h3>
         <div class="kit">
-          <div><span class="mono">Agents</span><p><b>LangGraph</b> · <b>RAG</b> · <b>Knowledge graphs</b> · <b>LLM evaluation</b> · LangChain · LangSmith · GEPA · fine-tuning (LLaMA, Whisper) · Hugging Face · PyTorch · TensorFlow · OpenCV</p></div>
-          <div><span class="mono">Reasoning</span><p><b>Neurosymbolic reasoning</b> · <b>Bayesian inference</b> · belief propagation · Thompson Sampling · causal inference · TransE · formal verification (OCL, Z3)</p></div>
-          <div><span class="mono">Code</span><p><b>Python</b> · <b>TypeScript</b> · <b>SQL (PL/pgSQL)</b> · <b>FastAPI</b> · Pydantic · Node.js · Django · Flask · Playwright · C / C++ · Java</p></div>
-          <div><span class="mono">Data</span><p><b>PostgreSQL</b> · <b>YugabyteDB</b> · <b>pgvector</b> · Redis · MongoDB · Pinecone · ChromaDB · event sourcing · CQRS · row-level security · Debezium · Docker</p></div>
-          <div><span class="mono">Models</span><p><b>Gemini</b> · <b>Claude</b> · OpenAI · Deepgram · Telnyx</p></div>
+          <div><span class="mono">Agents</span><p><b>AI agents</b> · <b>Multi-agent systems</b> · <b>LangGraph</b> · <b>RAG</b> · <b>LLM evaluation</b> · LangChain · LangSmith · prompt engineering · GEPA · vision-language models · fine-tuning (LLaMA, Whisper) · Hugging Face · PyTorch · TensorFlow · OpenCV</p></div>
+          <div><span class="mono">Reasoning</span><p><b>Knowledge graphs</b> · <b>Neurosymbolic reasoning</b> · <b>Bayesian inference</b> · belief propagation · Thompson Sampling · causal inference · TransE · formal verification (OCL, Z3)</p></div>
+          <div><span class="mono">Code</span><p><b>Python</b> · <b>TypeScript</b> · <b>SQL (PL/pgSQL)</b> · <b>FastAPI</b> · Pydantic · Node.js · Express · Django · Flask · REST APIs · Playwright · JavaScript · C / C++ · Java</p></div>
+          <div><span class="mono">Data</span><p><b>PostgreSQL</b> · <b>YugabyteDB</b> · <b>pgvector</b> · Redis · MongoDB · Pinecone · ChromaDB · event sourcing · CQRS · row-level security · Debezium · Docker · Linux</p></div>
+          <div><span class="mono">LLM &amp; voice</span><p><b>Gemini</b> · <b>Claude</b> · OpenAI · Deepgram · Telnyx</p></div>
           <div><span class="mono">Testing</span><p><b>pytest</b> · pytest-bdd · Hypothesis · Z3 · differential testing</p></div>
+          <div><span class="mono">Certified</span><p>Machine Learning Specialization · Mathematics for Machine Learning · Data Science</p></div>
         </div>
       </div>
     </div>
@@ -384,9 +418,9 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
 </main>
 
 <section id="next" class="wrap end" data-ch data-theme="flare">
-  <div class="mono">06 · Next</div>
+  <div class="mono">07 · Next</div>
   <h2 class="rv">The next chapter isn't <em>written</em> yet.</h2>
-  <p class="rv">If you're building AI that has to hold up outside the demo, I'd like to hear about it. I'm open to remote AI engineering roles.</p>
+  <p class="rv">If you're building AI that has to hold up outside the demo, I'd like to hear about it. I've led client discovery calls and owned projects end to end without a PM or tech lead. I'm open to remote AI engineering roles, and to relocation.</p>
   <a class="mail rv" href="mailto:ayeshaitshad124@gmail.com">ayeshaitshad124@gmail.com</a>
   <div class="soc rv">
     <a class="lnk" href="https://www.linkedin.com/in/ayesha-irshad/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -395,7 +429,7 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
     <span class="mono">+92 305 2023022 · Karachi · UTC+5</span>
   </div>
 </section>
-<footer class="mono"><span>© 2026 Ayesha Irshad</span><span>Last updated Nov 2026</span></footer>
+<footer class="mono"><span>© 2026 Ayesha Irshad</span><span>Last updated Dec 2026</span></footer>
 
 <script>
 (function(){
@@ -489,6 +523,7 @@ footer{position:relative;z-index:1;display:flex;justify-content:space-between;fl
     function(s){ return s.n + ' points · ' + s.e + ' connections — published'; },
     function(s){ return s.e + ' connections · ' + s.s + ' signals — agents act'; },
     function(s){ return s.e + ' connections · ' + s.s + ' signals — a graph that reasons'; },
+    function(s){ return s.e + ' connections · ' + s.s + ' signals — now building'; },
     function(){ return 'your move'; }
   ];
   var last = '';
